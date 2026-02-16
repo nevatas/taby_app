@@ -53,6 +53,34 @@
             color: #8A8174;
         }
 
+        .store-badge {
+            margin-top: 42px;
+            display: inline-block;
+        }
+
+        .store-badge img {
+            width: 210px;
+            height: auto;
+            display: block;
+            filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.12));
+            transition: transform 0.2s ease, filter 0.2s ease;
+        }
+
+        .store-badge:hover img {
+            transform: translateY(-2px);
+            filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.16));
+        }
+
+        @media (max-width: 600px) {
+            .store-badge {
+                margin-top: 32px;
+            }
+
+            .store-badge img {
+                width: 180px;
+            }
+        }
+
         .support {
             margin-top: auto;
             padding-top: 60px;
@@ -85,6 +113,9 @@
         </picture>
         <h1>Taby</h1>
         <p class="subtitle">Make Your Own Space</p>
+        <a class="store-badge" href="https://apps.apple.com/app/id6758339122" aria-label="Download on the App Store" target="_blank" rel="noopener noreferrer">
+            <img src="appstore-badge.png" alt="Download on the App Store">
+        </a>
     </div>
     <div class="support">
         <a href="https://t.me/serejens">Support</a>
